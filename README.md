@@ -11,11 +11,11 @@
 **全景式知识分解图系列**
 - **[宠物介绍插画](NanoBanana/宠物介绍插画.md)** - 以宠物为中心的百科式知识海报，包含品种来源、形态特征、性格习性、饲养须知、用品互动等六大模块
   
-  <img src="NanoBanana/宠物介绍插画..png" alt="宠物介绍插画示例" width="600">
+  <img src="NanoBanana/宠物介绍插画..png" alt="宠物介绍插画示例" width="300">
 
 - **[本草插画](NanoBanana/本草插画.md)** - 中药材全景分解图，涵盖原植物形态、药材本体、性味归经、功效应用、现代剂型等内容
   
-  <img src="NanoBanana/本草插画.png" alt="本草插画示例" width="600">
+  <img src="NanoBanana/本草插画.png" alt="本草插画示例" width="300">
 
 ## 🎯 设计理念
 
